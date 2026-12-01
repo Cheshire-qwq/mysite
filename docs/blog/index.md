@@ -10,5 +10,5 @@
 - [生辰礼](https://Cheshire-qwq.github.io/mysite/notes/sheng-chen-li/)<br>
 - [失败的任务](https://Cheshire-qwq.github.io/mysite/notes/shi-bai-de-ren-wu/)<br>
 - [醉酒](https://Cheshire-qwq.github.io/mysite/notes/zui-jiu/)<br>
-- [赖床](https://Cheshire-qwq.github.io/mysite/notes/lai-chuang/)
-  
+- [赖床](https://Cheshire-qwq.github.io/mysite/notes/lai-chuang/)<br>
+- [重炮](https://Cheshire-qwq.github.io/mysite/notes/zhong-pao/)
