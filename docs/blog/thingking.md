@@ -6,9 +6,9 @@
 
 > 为方便管理，仅在LOFTER、qq相册、个人网站发布上传文章，如果你喜欢我的文，可以去LOFTER点点喜欢收藏推荐，感谢你的观看和支持
 
-- [论剑](_论剑.md)
-- [排卵期](_排卵期.md)
-- [生辰礼](_生辰礼.md)
-- [失败的任务](_失败的任务.md)
-- [醉酒](_醉酒.md)
-- [赖床](_赖床.md)
+- [论剑](https://Cheshire-qwq.github.io/mysite/notes/lun-jian/)
+- [排卵期](https://Cheshire-qwq.github.io/mysite/notes/pai-luan-qi/)
+- [生辰礼](https://Cheshire-qwq.github.io/mysite/notes/sheng-chen-li/)
+- [失败的任务](https://Cheshire-qwq.github.io/mysite/notes/shi-bai-de-ren-wu/)
+- [醉酒](https://Cheshire-qwq.github.io/mysite/notes/zui-jiu/)
+- [赖床](https://Cheshire-qwq.github.io/mysite/notes/lai-chuang/)
